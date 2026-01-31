@@ -1,0 +1,18 @@
+{
+  "name": "swifttranslator-e2e-tests",
+  "version": "1.0.0",
+  "description": "Playwright E2E tests for Swift Translator Singlish to Sinhala",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:ui-only": "playwright test tests/ui-stability.spec.js",
+    "test:translation": "playwright test tests/translation.spec.js",
+    "read-excel": "node scripts/read-excel.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "xlsx": "^0.18.5"
+  }
+}
